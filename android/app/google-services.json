@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "221976422925",
+    "project_id": "festi-4bcc8",
+    "storage_bucket": "festi-4bcc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221976422925:android:6ff9105af441a3a24a0344",
+        "android_client_info": {
+          "package_name": "com.festi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8Xdlp1TjN5AWZF6rc8F7sQ_kCYXLUlGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221976422925:android:587265fc04fa081b4a0344",
+        "android_client_info": {
+          "package_name": "com.festivalapp.festival_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8Xdlp1TjN5AWZF6rc8F7sQ_kCYXLUlGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
